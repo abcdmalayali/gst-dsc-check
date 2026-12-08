@@ -1,0 +1,5 @@
+*.exe
+*.zip
+*.png
+!screenshot.png
+publish/
