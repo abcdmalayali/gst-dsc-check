@@ -85,3 +85,6 @@ powershell -ExecutionPolicy Bypass -File build\build.ps1
 ## License
 
 MIT - see [LICENSE](LICENSE).
+## Credits
+
+Built with [Claude](https://claude.ai) by Anthropic.
